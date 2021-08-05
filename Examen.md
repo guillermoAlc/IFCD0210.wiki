@@ -39,5 +39,18 @@
 
 ![hd4](https://user-images.githubusercontent.com/82201666/128347167-5629a2e5-d371-476f-a523-6f366a2e9085.PNG)
 
+***
 
 
+# Ejercicio 3
+
+* Buscamos la imagen en Docker Hub
+> https://hub.docker.com/_/getting-started
+
+* Corremos la imagen en la consola:
+> docker run -d -p 3000:80 docker/getting-started
+
+* Para ejecutar getting-started abrimos el navegador e introducimos:
+> localhost://3000/
+
+* Podemos consultar los logs y las estadísticas desde el portainer
