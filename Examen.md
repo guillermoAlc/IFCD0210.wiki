@@ -22,19 +22,3 @@
 
 
 ------------
-Ejercicio 1
-Clona tu repositorio IFCD0210 en una carpeta de tu máquina virtual
- git clone https://github.com/guillermoAlc/IFCD0210.git
-Crea una carpeta MF0493_3 - Intranet a nivel raíz
- mkdir MF0493_3-Intranet
-Crear carpeta examen
- mkdir Examen
-Dentro de examen crea un archivo examen_tuNombre.md
- touch examen_guillermo.md
-Crea un commit con e mensaje “inicio Examen - Tu nombre”
- git commit -am "inicio Examen - Guillermo"
-Sincroniza tu repositorio con un push de los cambios realizados
- git push origin master
-En github, crea en el wiki del repositorio IFCD0210 una página titulada Examen
-
-Dentro de la página del Wiki Examen - Crea un apartado de primer nivel con una captura de pantalla de tu repositorio mostrando la estructura del repositorio
