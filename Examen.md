@@ -18,3 +18,26 @@
  > git push origin master
 * En github, crea en el wiki del repositorio IFCD0210 una página titulada Examen
 * Dentro de la página del Wiki Examen - Crea un apartado de primer nivel con una captura de pantalla de tu repositorio mostrando la estructura del repositorio
+
+
+------------
+
+# Ejercicio 2 
+* Abrir Virtual-Box y crear una nueva máquina virtual
+![nueva](https://user-images.githubusercontent.com/82201666/128346941-857d7d0d-4bf4-4fbb-99a9-1c367c7d34d9.GIF)
+
+* Damos un nombre a la máquina virtual y especificamos el sistema operativo y la arquitectura.
+
+![nombre](https://user-images.githubusercontent.com/82201666/128347025-23c11e9c-386d-49d6-8366-78c8cfcd5120.png)
+
+* Especificamos la memoria teniendo en cuenta que esta memoria se toma de la máquina anfitriona. Se recomienda no sobrepasar el 50% de la memoria total de la máquina anfitriona.
+
+![memoria](https://user-images.githubusercontent.com/82201666/128347275-dfcd16ee-8014-447f-9b44-9a80bd2cff2e.PNG)
+
+
+*  Especificamos el tamaño y tipo del disco. Podemos dejar las opciones que vienen por defecto.
+
+![hd4](https://user-images.githubusercontent.com/82201666/128347167-5629a2e5-d371-476f-a523-6f366a2e9085.PNG)
+
+
+
