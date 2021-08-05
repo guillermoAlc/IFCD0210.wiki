@@ -52,5 +52,51 @@
 
 * Para ejecutar getting-started abrimos el navegador e introducimos:
 > localhost://3000/
+:
+* Podemos consultar los logs y las estadísticas desde el portainer:
 
-* Podemos consultar los logs y las estadísticas desde el portainer
+![logs](https://user-images.githubusercontent.com/82201666/128349635-6cdc6863-6f7a-40cb-8820-5afbeb142e56.PNG)
+
+![stats](https://user-images.githubusercontent.com/82201666/128349732-c30bea03-49c8-4083-9713-45cf3ac21174.PNG)
+
+
+
+***
+
+# Ejercicio 4
+
+* Creamos el archivo docker-compose.yml con los servicios
+
+![docker compose](https://user-images.githubusercontent.com/82201666/128348863-b437935c-1958-48ff-b755-545940ea4dfa.png)
+```
+version: '3'
+
+services:
+  mysql:
+    image: mysql:5.7.28
+    ports:
+      - 3306:3306
+    environment:
+      - MYSQL_ROOT_PASSWORD=guillermo
+      - MYSQL_DATABASE=focyl
+      - MYSQL_USER=user
+      - MYSQL_PASSWORD=password
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    ports:
+      - 8080:80
+    environment:
+      - PMA_HOST=mysql
+    depends_on:
+      - mysql
+
+volumes:
+```
+
+* Desde el directorio donde tenemos guardado el yml, ejecutamos:
+```console
+docker-compose up  
+```
